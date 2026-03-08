@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ashford University — Excellence, Innovation, Legacy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700;800&family=Cinzel:wght@600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <span>📍 1 Ashford Drive, Cambridge, MA 02138</span>
+        <span class="tb-div">|</span>
+        <span>📞 +1 (617) 555-0100</span>
+      </div>
+      <div class="topbar-right">
+        <a href="#portal" onclick="openPortal()">Student Portal</a>
+        <span class="tb-div">|</span>
+        <a href="#contact">Staff Directory</a>
+        <span class="tb-div">|</span>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span id="themeIcon">◑</span> Mode
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <div class="logo-crest">
+          <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+            <polygon points="22,3 40,14 40,30 22,41 4,30 4,14" fill="none" stroke="#c9a84c" stroke-width="1.5"/>
+            <polygon points="22,8 35,16 35,28 22,36 9,28 9,16" fill="#0b1f4a" stroke="#c9a84c" stroke-width="1"/>
+            <text x="22" y="27" text-anchor="middle" font-family="Cinzel" font-size="14" fill="#c9a84c" font-weight="700">A</text>
+          </svg>
+        </div>
+        <div class="logo-words">
+          <span class="logo-name">Ashford</span>
+          <span class="logo-sub">University</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#programs" class="nav-link">Programs</a></li>
+        <li><a href="#admissions" class="nav-link">Admissions</a></li>
+        <li><a href="#faculty" class="nav-link">Faculty</a></li>
+        <li><a href="#news" class="nav-link">News</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#admissions" class="nav-apply">Apply Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=1800&q=80" alt="Ashford University Campus" class="hero-img"/>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">Est. 1892 · Cambridge, Massachusetts</div>
+      <h1 class="hero-headline">
+        <span class="reveal line-1">Welcome to</span>
+        <span class="reveal line-2">Ashford</span>
+        <span class="reveal line-3">University</span>
+      </h1>
+      <p class="hero-desc reveal delay-3">Where curiosity meets excellence. A century of shaping brilliant minds, pioneering research, and building tomorrow's leaders.</p>
+      <div class="hero-ctas reveal delay-4">
+        <a href="#admissions" class="btn-gold">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/></svg>
+          Apply Now
+        </a>
+        <a href="#programs" class="btn-outline-white">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 14l9-5-9-5-9 5 9 5z"/><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055"/></svg>
+          Explore Programs
+        </a>
+      </div>
+    </div>
+    <div class="hero-stats reveal delay-5">
+      <div class="hstat"><span class="hstat-n" data-target="132">0</span><span class="hstat-s">+</span><p>Years of Excellence</p></div>
+      <div class="hstat-line"></div>
+      <div class="hstat"><span class="hstat-n" data-target="28000">0</span><span class="hstat-s">+</span><p>Enrolled Students</p></div>
+      <div class="hstat-line"></div>
+      <div class="hstat"><span class="hstat-n" data-target="1400">0</span><span class="hstat-s">+</span><p>Faculty Members</p></div>
+      <div class="hstat-line"></div>
+      <div class="hstat"><span class="hstat-n" data-target="87">0</span><span class="hstat-s">%</span><p>Graduate Employment</p></div>
+    </div>
+    <div class="hero-scroll-cue">
+      <span>Discover More</span>
+      <div class="scroll-bar"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="about-diagonal-top"></div>
+    <div class="container about-grid">
+      <div class="about-visual reveal">
+        <div class="about-img-frame">
+          <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=700&q=80" alt="Campus Quad"/>
+          <div class="img-accent"></div>
+        </div>
+        <div class="about-quote-card">
+          <svg class="quote-mark" width="40" height="30" viewBox="0 0 40 30"><path d="M0 30V17.5C0 7.833 5.333 2.167 16 0l2 4C13.333 5.333 11 8 11 12h7V30H0zm22 0V17.5C22 7.833 27.333 2.167 38 0l2 4C35.333 5.333 33 8 33 12h7V30H22z" fill="#c9a84c" opacity="0.4"/></svg>
+          <p>"The purpose of education is to replace an empty mind with an open one."</p>
+          <span>— Malcolm Forbes</span>
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <span class="eyebrow">Our Story</span>
+        <h2 class="section-title">A Legacy of <em>Academic Excellence</em></h2>
+        <p class="about-lead">Founded in 1892, Ashford University has stood for over a century as a beacon of intellectual rigor, compassionate leadership, and world-changing research.</p>
+        <p class="about-body">From our storied redbrick quad to our cutting-edge research laboratories, Ashford offers an environment where tradition and innovation coexist. Our alumni shape governments, industries, and cultural institutions across every continent.</p>
+        <div class="about-mv">
+          <div class="mv-card">
+            <div class="mv-icon">🎯</div>
+            <strong>Our Mission</strong>
+            <p>To advance knowledge through rigorous scholarship, foster critical thinking, and cultivate graduates who serve humanity with integrity and purpose.</p>
+          </div>
+          <div class="mv-card">
+            <div class="mv-icon">🔭</div>
+            <strong>Our Vision</strong>
+            <p>To be recognized globally as a university where transformative research, inclusive excellence, and ethical leadership converge.</p>
+          </div>
+        </div>
+        <div class="about-highlights">
+          <div class="highlight">
+            <div class="hl-icon">👨‍🏫</div>
+            <div><strong>World-Class Faculty</strong><p>140+ Nobel laureates and nationally ranked professors.</p></div>
+          </div>
+          <div class="highlight">
+            <div class="hl-icon">🏛️</div>
+            <div><strong>Modern Facilities</strong><p>State-of-the-art labs, libraries, and innovation centers.</p></div>
+          </div>
+          <div class="highlight">
+            <div class="hl-icon">🌐</div>
+            <div><strong>Global Partnerships</strong><p>Exchange programs with 200+ universities worldwide.</p></div>
+          </div>
+          <div class="highlight">
+            <div class="hl-icon">🔬</div>
+            <div><strong>Research Impact</strong><p>$850M in annual research funding across all disciplines.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section class="programs section" id="programs">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Academic Offerings</span>
+        <h2 class="section-title">Explore Our <em>Programs</em></h2>
+        <p class="section-desc">From undergraduate to doctoral, our 200+ programs span every discipline — each designed to challenge, inspire, and prepare you for impact.</p>
+        <div class="course-search">
+          <input type="text" id="courseSearch" placeholder="Search programs, majors, or departments..." oninput="filterCourses()"/>
+          <button onclick="filterCourses()">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="programs-grid" id="programsGrid">
+        <div class="prog-card reveal-card" data-search="engineering technology stem science">
+          <div class="prog-img" style="background-image:url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=500&q=80')"></div>
+          <div class="prog-color-bar eng"></div>
+          <div class="prog-body">
+            <div class="prog-icon">⚙️</div>
+            <h3>Engineering</h3>
+            <p>Civil, mechanical, electrical, and aerospace engineering programs with hands-on research facilities and industry partnerships.</p>
+            <div class="prog-meta"><span>B.S. · M.S. · Ph.D.</span><span>4 years</span></div>
+            <a href="#admissions" class="btn-prog">Learn More →</a>
+          </div>
+        </div>
+        <div class="prog-card reveal-card" data-search="business administration management economics finance">
+          <div class="prog-img" style="background-image:url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=500&q=80')"></div>
+          <div class="prog-color-bar bus"></div>
+          <div class="prog-body">
+            <div class="prog-icon">📊</div>
+            <h3>Business Administration</h3>
+            <p>Comprehensive MBA and undergraduate programs in management, finance, entrepreneurship, and global strategy.</p>
+            <div class="prog-meta"><span>B.B.A. · MBA · Ph.D.</span><span>4 years</span></div>
+            <a href="#admissions" class="btn-prog">Learn More →</a>
+          </div>
+        </div>
+        <div class="prog-card reveal-card" data-search="computer science technology programming ai software">
+          <div class="prog-img" style="background-image:url('https://images.unsplash.com/photo-1550439062-609e1531270e?w=500&q=80')"></div>
+          <div class="prog-color-bar cs"></div>
+          <div class="prog-body">
+            <div class="prog-icon">💻</div>
+            <h3>Computer Science</h3>
+            <p>Cutting-edge curriculum in AI, machine learning, cybersecurity, software engineering, and data science.</p>
+            <div class="prog-meta"><span>B.S. · M.S. · Ph.D.</span><span>4 years</span></div>
+            <a href="#admissions" class="btn-prog">Learn More →</a>
+          </div>
+        </div>
+        <div class="prog-card reveal-card" data-search="medicine health medical biology pre-med clinical">
+          <div class="prog-img" style="background-image:url('https://images.unsplash.com/photo-1576671081837-49000212a370?w=500&q=80')"></div>
+          <div class="prog-color-bar med"></div>
+          <div class="prog-body">
+            <div class="prog-icon">🩺</div>
+            <h3>Medicine & Health Sciences</h3>
+            <p>Rigorous medical programs led by practicing physicians with simulation labs and clinical placements at partner hospitals.</p>
+            <div class="prog-meta"><span>Pre-Med · M.D. · Ph.D.</span><span>4–8 years</span></div>
+            <a href="#admissions" class="btn-prog">Learn More →</a>
+          </div>
+        </div>
+        <div class="prog-card reveal-card" data-search="education teaching pedagogy learning curriculum">
+          <div class="prog-img" style="background-image:url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=500&q=80')"></div>
+          <div class="prog-color-bar edu"></div>
+          <div class="prog-body">
+            <div class="prog-icon">📚</div>
+            <h3>Education</h3>
+            <p>Innovative teacher education, educational leadership, and learning design programs for the modern classroom.</p>
+            <div class="prog-meta"><span>B.Ed. · M.Ed. · Ed.D.</span><span>4 years</span></div>
+            <a href="#admissions" class="btn-prog">Learn More →</a>
+          </div>
+        </div>
+        <div class="prog-card reveal-card" data-search="arts humanities literature philosophy history culture">
+          <div class="prog-img" style="background-image:url('https://images.unsplash.com/photo-1578301978018-3005759f48f7?w=500&q=80')"></div>
+          <div class="prog-color-bar art"></div>
+          <div class="prog-body">
+            <div class="prog-icon">🎨</div>
+            <h3>Arts & Humanities</h3>
+            <p>Vibrant programs in literature, philosophy, history, fine arts, music, and cultural studies fostering critical inquiry.</p>
+            <div class="prog-meta"><span>B.A. · M.A. · Ph.D.</span><span>4 years</span></div>
+            <a href="#admissions" class="btn-prog">Learn More →</a>
+          </div>
+        </div>
+      </div>
+      <div class="programs-cta">
+        <a href="#admissions" class="btn-navy">View All 200+ Programs</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADMISSIONS -->
+  <section class="admissions section" id="admissions">
+    <div class="admissions-bg"></div>
+    <div class="container">
+      <div class="section-header light">
+        <span class="eyebrow light">Join Our Community</span>
+        <h2 class="section-title light">Admissions & <em>Financial Aid</em></h2>
+        <p class="section-desc light">We welcome students from every background. Our need-blind admissions policy ensures talent — not finances — determines your future.</p>
+      </div>
+      <div class="admissions-grid">
+        <div class="adm-card reveal-card">
+          <div class="adm-num">01</div>
+          <div class="adm-icon">📋</div>
+          <h3>Requirements</h3>
+          <ul>
+            <li>High school diploma or equivalent</li>
+            <li>Minimum GPA of 3.0 (recommended)</li>
+            <li>SAT/ACT scores (optional post-2024)</li>
+            <li>Two letters of recommendation</li>
+            <li>Personal statement (500–650 words)</li>
+            <li>English proficiency (TOEFL/IELTS)</li>
+          </ul>
+        </div>
+        <div class="adm-card reveal-card">
+          <div class="adm-num">02</div>
+          <div class="adm-icon">🗺️</div>
+          <h3>Application Process</h3>
+          <ul>
+            <li>Create your Ashford Portal account</li>
+            <li>Complete the online application form</li>
+            <li>Upload supporting documents</li>
+            <li>Submit application fee ($75)</li>
+            <li>Attend virtual or in-person interview</li>
+            <li>Receive decision within 4–6 weeks</li>
+          </ul>
+        </div>
+        <div class="adm-card reveal-card">
+          <div class="adm-num">03</div>
+          <div class="adm-icon">💰</div>
+          <h3>Tuition & Scholarships</h3>
+          <ul>
+            <li>Tuition from $18,500/year</li>
+            <li>Merit scholarships up to full tuition</li>
+            <li>Need-based financial aid available</li>
+            <li>Work-study programs on campus</li>
+            <li>International student grants</li>
+            <li>Payment plans with 0% interest</li>
+          </ul>
+        </div>
+      </div>
+      <div class="adm-deadlines reveal">
+        <h3>Key Deadlines</h3>
+        <div class="deadlines-row">
+          <div class="deadline-item">
+            <span class="dl-label">Early Decision</span>
+            <span class="dl-date">November 1</span>
+          </div>
+          <div class="deadline-item">
+            <span class="dl-label">Regular Decision</span>
+            <span class="dl-date">January 15</span>
+          </div>
+          <div class="deadline-item">
+            <span class="dl-label">Transfer Students</span>
+            <span class="dl-date">March 1</span>
+          </div>
+          <div class="deadline-item">
+            <span class="dl-label">International</span>
+            <span class="dl-date">December 1</span>
+          </div>
+        </div>
+      </div>
+      <div class="adm-cta reveal">
+        <a href="#contact" class="btn-gold large">Begin Your Application →</a>
+        <a href="#contact" class="btn-outline-gold">Request Information</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACULTY -->
+  <section class="faculty section" id="faculty">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Meet the Scholars</span>
+        <h2 class="section-title">Distinguished <em>Faculty</em></h2>
+        <p class="section-desc">Our professors aren't just teachers — they're authors, researchers, and innovators at the cutting edge of their fields.</p>
+      </div>
+      <div class="faculty-grid">
+        <div class="faculty-card reveal-card">
+          <div class="fac-img-wrap">
+            <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=400&q=80" alt="Prof. Edward Whitmore"/>
+            <div class="fac-dept eng-dept">Engineering</div>
+          </div>
+          <div class="fac-info">
+            <h3>Prof. Edward Whitmore</h3>
+            <span class="fac-title">Dean, School of Engineering</span>
+            <p>MIT graduate, 25 years of research in quantum computing and materials science. Author of 3 textbooks.</p>
+            <div class="fac-tags"><span>Quantum Computing</span><span>Nanotechnology</span></div>
+          </div>
+        </div>
+        <div class="faculty-card reveal-card">
+          <div class="fac-img-wrap">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80" alt="Dr. Clara Hendricks"/>
+            <div class="fac-dept med-dept">Medicine</div>
+          </div>
+          <div class="fac-info">
+            <h3>Dr. Clara Hendricks</h3>
+            <span class="fac-title">Professor of Neuroscience</span>
+            <p>Harvard Medical alumna and WHO advisor. Pioneer in Alzheimer's gene therapy research since 2002.</p>
+            <div class="fac-tags"><span>Neuroscience</span><span>Gene Therapy</span></div>
+          </div>
+        </div>
+        <div class="faculty-card reveal-card">
+          <div class="fac-img-wrap">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80" alt="Prof. James Okafor"/>
+            <div class="fac-dept bus-dept">Business</div>
+          </div>
+          <div class="fac-info">
+            <h3>Prof. James Okafor</h3>
+            <span class="fac-title">Chair, Business School</span>
+            <p>Former Goldman Sachs VP and Forbes 40 Under 40. Expert in emerging market economics and fintech.</p>
+            <div class="fac-tags"><span>Economics</span><span>FinTech</span></div>
+          </div>
+        </div>
+        <div class="faculty-card reveal-card">
+          <div class="fac-img-wrap">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80" alt="Dr. Mei Lin"/>
+            <div class="fac-dept cs-dept">CS & AI</div>
+          </div>
+          <div class="fac-info">
+            <h3>Dr. Mei Lin</h3>
+            <span class="fac-title">Director, AI Research Lab</span>
+            <p>Stanford Ph.D., ex-Google DeepMind researcher. Leading Ashford's $120M artificial intelligence initiative.</p>
+            <div class="fac-tags"><span>Machine Learning</span><span>Ethics in AI</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAMPUS LIFE -->
+  <section class="campus section" id="campus">
+    <div class="campus-header-bg"></div>
+    <div class="container">
+      <div class="section-header light">
+        <span class="eyebrow light">Life at Ashford</span>
+        <h2 class="section-title light">Campus <em>Life</em></h2>
+        <p class="section-desc light">Education extends beyond the classroom. Discover a vibrant community of 200+ clubs, championship sports, and world-class facilities.</p>
+      </div>
+      <div class="campus-mosaic">
+        <div class="campus-tile tall reveal-card" style="background-image:url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600&q=80')">
+          <div class="tile-overlay"><h3>Student Clubs</h3><p>200+ organizations for every interest, passion, and career path.</p></div>
+        </div>
+        <div class="campus-tile reveal-card" style="background-image:url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&q=80')">
+          <div class="tile-overlay"><h3>Athletics & Sports</h3><p>22 varsity teams, 3 championship titles in the last decade.</p></div>
+        </div>
+        <div class="campus-tile reveal-card" style="background-image:url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&q=80')">
+          <div class="tile-overlay"><h3>Events & Festivals</h3><p>Annual arts festivals, lecture series, and cultural celebrations.</p></div>
+        </div>
+        <div class="campus-tile wide reveal-card" style="background-image:url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&q=80')">
+          <div class="tile-overlay"><h3>Campus Facilities</h3><p>Olympic pool, 500,000-book library, maker spaces, and 5 dining halls.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq section" id="faq">
+    <div class="container faq-container">
+      <div class="faq-left reveal">
+        <span class="eyebrow">Got Questions?</span>
+        <h2 class="section-title">Frequently <em>Asked</em></h2>
+        <p>Can't find your answer? Our admissions team is available Monday–Friday, 8 AM–6 PM.</p>
+        <a href="#contact" class="btn-navy">Contact Admissions</a>
+      </div>
+      <div class="faq-right">
+        <div class="faq-item reveal-card" onclick="toggleFaq(this)">
+          <div class="faq-q">What is the student-to-faculty ratio? <span class="faq-icon">+</span></div>
+          <div class="faq-a">Ashford maintains a 12:1 student-to-faculty ratio, ensuring personalized attention and mentorship for every enrolled student.</div>
+        </div>
+        <div class="faq-item reveal-card" onclick="toggleFaq(this)">
+          <div class="faq-q">Is on-campus housing guaranteed? <span class="faq-icon">+</span></div>
+          <div class="faq-a">On-campus housing is guaranteed for all first-year students. We have 14 residence halls and suite-style accommodations for upperclassmen and graduate students.</div>
+        </div>
+        <div class="faq-item reveal-card" onclick="toggleFaq(this)">
+          <div class="faq-q">Does Ashford accept transfer students? <span class="faq-icon">+</span></div>
+          <div class="faq-a">Yes! We welcome transfer students with up to 60 transferable credits. Our transfer team provides dedicated support to ensure a smooth transition.</div>
+        </div>
+        <div class="faq-item reveal-card" onclick="toggleFaq(this)">
+          <div class="faq-q">Are online programs available? <span class="faq-icon">+</span></div>
+          <div class="faq-a">Ashford Online offers 50+ fully accredited degree programs. Online students receive the same quality education and access to faculty as on-campus students.</div>
+        </div>
+        <div class="faq-item reveal-card" onclick="toggleFaq(this)">
+          <div class="faq-q">What career support is available? <span class="faq-icon">+</span></div>
+          <div class="faq-a">Our Career Center provides resume coaching, mock interviews, internship placements, and a network of 180,000+ alumni across 80 countries. 87% of graduates are employed within 6 months.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS & EVENTS -->
+  <section class="news section" id="news">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Stay Informed</span>
+        <h2 class="section-title">Latest <em>News & Events</em></h2>
+        <p class="section-desc">From groundbreaking research to campus milestones, stay connected with the pulse of Ashford.</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card featured reveal-card">
+          <div class="news-img" style="background-image:url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&q=80')">
+            <div class="news-tag featured-tag">Featured</div>
+          </div>
+          <div class="news-body">
+            <div class="news-meta"><span>Research</span><span>Dec 5, 2024</span></div>
+            <h3>Ashford AI Lab Receives $120M Federal Grant for Quantum Computing Initiative</h3>
+            <p>The landmark funding will establish a new research center and create 200 graduate fellowships over the next decade.</p>
+            <a href="#" class="news-link">Read Full Story →</a>
+          </div>
+        </article>
+        <article class="news-card reveal-card">
+          <div class="news-img sm" style="background-image:url('https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?w=500&q=80')">
+            <div class="news-tag">Event</div>
+          </div>
+          <div class="news-body">
+            <div class="news-meta"><span>Campus Event</span><span>Jan 15, 2025</span></div>
+            <h3>Spring Convocation: Celebrating the Class of 2025</h3>
+            <p>Join us as we honor 4,200 graduating students in the 132nd Annual Ashford Commencement.</p>
+            <a href="#" class="news-link">Read More →</a>
+          </div>
+        </article>
+        <article class="news-card reveal-card">
+          <div class="news-img sm" style="background-image:url('https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=500&q=80')">
+            <div class="news-tag">Achievement</div>
+          </div>
+          <div class="news-body">
+            <div class="news-meta"><span>Academic</span><span>Nov 28, 2024</span></div>
+            <h3>Professor Clara Hendricks Named to TIME's 100 Most Influential People</h3>
+            <p>Our distinguished neuroscience chair joins a list of global innovators for her breakthrough Alzheimer's research.</p>
+            <a href="#" class="news-link">Read More →</a>
+          </div>
+        </article>
+        <article class="news-card reveal-card">
+          <div class="news-img sm" style="background-image:url('https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=500&q=80')">
+            <div class="news-tag">Culture</div>
+          </div>
+          <div class="news-body">
+            <div class="news-meta"><span>Arts</span><span>Jan 20, 2025</span></div>
+            <h3>Ashford Winter Arts Festival Returns with 3 Days of Music, Art & Performance</h3>
+            <p>Over 5,000 attendees expected for this beloved annual celebration of student creativity and cultural expression.</p>
+            <a href="#" class="news-link">Read More →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-left reveal">
+        <span class="eyebrow">We'd Love to Hear From You</span>
+        <h2 class="section-title">Get In <em>Touch</em></h2>
+        <p class="contact-intro">Whether you're a prospective student, current enrollee, or community member, we're here to help. Reach out and a member of our team will respond within 24 hours.</p>
+        <div class="contact-info-items">
+          <div class="ci">
+            <div class="ci-icon">📍</div>
+            <div><strong>Address</strong><span>1 Ashford Drive, Cambridge, MA 02138, USA</span></div>
+          </div>
+          <div class="ci">
+            <div class="ci-icon">📞</div>
+            <div><strong>Phone</strong><span>+1 (617) 555-0100</span></div>
+          </div>
+          <div class="ci">
+            <div class="ci-icon">✉️</div>
+            <div><strong>Email</strong><span>admissions@ashford.edu</span></div>
+          </div>
+          <div class="ci">
+            <div class="ci-icon">🕐</div>
+            <div><strong>Office Hours</strong><span>Mon–Fri: 8:00 AM – 6:00 PM</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal">
+        <form class="contact-form" onsubmit="handleContact(event)">
+          <h3>Send a Message</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" placeholder="Your name" required/>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="you@email.com" required/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <select>
+              <option>Admissions Inquiry</option>
+              <option>Program Information</option>
+              <option>Financial Aid</option>
+              <option>Campus Visit</option>
+              <option>General Question</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="5" placeholder="How can we help you?" required></textarea>
+          </div>
+          <button type="submit" class="btn-gold full">Send Message</button>
+        </form>
+      </div>
+    </div>
+    <div class="map-wrap">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47059.15!2d-71.1167!3d42.3736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e37a0d559a1af3%3A0x31e84afc49bff6c2!2sCambridge%2C%20MA!5e0!3m2!1sen!2sus!4v1700000000000" width="100%" height="380" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <div class="logo-crest sm">
+            <svg width="36" height="36" viewBox="0 0 44 44" fill="none">
+              <polygon points="22,3 40,14 40,30 22,41 4,30 4,14" fill="none" stroke="#c9a84c" stroke-width="1.5"/>
+              <polygon points="22,8 35,16 35,28 22,36 9,28 9,16" fill="#0b1f4a" stroke="#c9a84c" stroke-width="1"/>
+              <text x="22" y="27" text-anchor="middle" font-family="Cinzel" font-size="14" fill="#c9a84c" font-weight="700">A</text>
+            </svg>
+          </div>
+          <div class="logo-words">
+            <span class="logo-name ft">Ashford</span>
+            <span class="logo-sub ft">University</span>
+          </div>
+        </a>
+        <p>Inspiring generations of thinkers, creators, and leaders since 1892.</p>
+        <div class="footer-socials">
+          <a href="#" class="fsoc" aria-label="Facebook">f</a>
+          <a href="#" class="fsoc" aria-label="Twitter">𝕏</a>
+          <a href="#" class="fsoc" aria-label="Instagram">◎</a>
+          <a href="#" class="fsoc" aria-label="LinkedIn">in</a>
+          <a href="#" class="fsoc" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Ashford</a></li>
+          <li><a href="#programs">Academic Programs</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#faculty">Faculty</a></li>
+          <li><a href="#campus">Campus Life</a></li>
+          <li><a href="#news">News & Events</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#" onclick="openPortal()">Student Portal</a></li>
+          <li><a href="#">Library</a></li>
+          <li><a href="#">Career Center</a></li>
+          <li><a href="#">Research Hub</a></li>
+          <li><a href="#">Alumni Network</a></li>
+          <li><a href="#">Giving to Ashford</a></li>
+          <li><a href="#">Campus Map</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p>Get university news, events, and academic insights delivered to your inbox.</p>
+        <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+          <input type="email" placeholder="Your email address" required/>
+          <button type="submit">Subscribe →</button>
+        </form>
+        <div class="footer-accred">
+          <span>NECHE Accredited</span>
+          <span>AAU Member</span>
+          <span>R1 Research</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Ashford University. All Rights Reserved. | Cambridge, Massachusetts</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Accessibility</a>
+        <a href="#">Non-Discrimination</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STUDENT PORTAL MODAL -->
+  <div class="modal-overlay" id="portalModal">
+    <div class="modal-box portal-modal">
+      <button class="modal-close" onclick="closePortal()">✕</button>
+      <div class="portal-header">
+        <svg width="48" height="48" viewBox="0 0 44 44" fill="none">
+          <polygon points="22,3 40,14 40,30 22,41 4,30 4,14" fill="none" stroke="#c9a84c" stroke-width="1.5"/>
+          <polygon points="22,8 35,16 35,28 22,36 9,28 9,16" fill="#0b1f4a" stroke="#c9a84c" stroke-width="1"/>
+          <text x="22" y="27" text-anchor="middle" font-family="Cinzel" font-size="14" fill="#c9a84c" font-weight="700">A</text>
+        </svg>
+        <h2>Student Portal</h2>
+        <p>Sign in to access your courses, grades, and university services.</p>
+      </div>
+      <form onsubmit="handlePortalLogin(event)">
+        <div class="form-group">
+          <label>Student ID or Email</label>
+          <input type="text" placeholder="e.g. AU123456 or name@ashford.edu" required/>
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" placeholder="Your password" required/>
+        </div>
+        <button type="submit" class="btn-gold full">Sign In to Portal</button>
+        <div class="portal-links">
+          <a href="#">Forgot Password?</a>
+          <a href="#">First-time Login Help</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
